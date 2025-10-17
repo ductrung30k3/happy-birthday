@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy birthday</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="cake_container">
+            <img src="./cake_img.png" alt="" class="cake_img">
+        </div>
+        <hr class="line">
+    </div>
+    <img src="./point.png" alt="" class="point-icon">
+    <img src="./letter.png" alt="" class="letter" id="letter" onclick="openLetterValidation()">
+    <div class="overlay" id="overlay" onclick="closeLetter()"></div>
+    <div class="letter_content" id="letter_content">
+        <div class="avatar_container">
+            <img src="./avatar.png" alt="">
+        </div>
+        <span id="letter_content_text"></span>
+        <img class="logo" src="./icon.png" alt="">
+    </div>
+    <div class="dialog" id="dialog">
+        <label for="">Nhập tên của bạn:</label>
+        <div class="error_msg" id="error"></div>
+        <input type="text" class="input">
+        <div class="button_container">
+            <button class="button" onclick="openLetter()">OK</button>
+        </div>
+    </div>
+    <img src="./left-icon.png" alt="" class="left-icon">
+    <img src="./left-icon2.png" alt="" class="left-icon2">
+    <img src="./right-icon.png" alt="" class="right-icon">
+    <img src="./right-icon2.png" alt="" class="right-icon2">
+    <script src="./script.js"></script>
+</body>
+</html>

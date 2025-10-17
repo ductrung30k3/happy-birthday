@@ -1,0 +1,190 @@
+body {
+    background-color: #f0dce5;
+}
+.left-icon2 {
+    position: absolute;
+    width: 150px;
+    left: 0;
+    top: 0;
+    z-index: -1;
+}
+.left-icon {
+    position: absolute;
+    width: 100px;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+}
+.right-icon2 {
+    position: absolute;
+    width: 150px;
+    right: 0;
+    top: 0;
+    z-index: -1;
+}
+.right-icon {
+    position: absolute;
+    width: 100px;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+.container {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    width: 100%;
+}
+.line {
+    height: 5px;
+    background-color: #000;
+    border-radius: 10px;
+    width: 80%;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    z-index: 2;
+}
+.cake_container {
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+}
+.cake_container .cake_img {
+    width: 40%;
+}
+.letter {
+    position: absolute;
+    width: 120px;
+    top: 10%;
+    left: 35%;
+    animation: floatUpDown 2s ease-in-out infinite;
+    cursor: pointer;
+}
+
+@keyframes floatUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+.letter_content {
+    position: absolute;
+    white-space: normal;
+    border: 1px solid #000;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    background-color: white;
+    width: 80%;
+    border-radius: 5px;
+    padding: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #f2f4f1;
+    display: none;
+    z-index: 3;
+}
+.avatar_container {
+    display: flex;
+    justify-content: center;
+}
+.avatar_container img {
+    width: 100px;
+    height: 110px;
+    border-radius: 10px;
+    border: 2px solid #000;
+    margin-bottom: 10px;
+}
+.point-icon {
+    position: absolute;
+    top: 28%;
+    left: 50%;
+    transform: translateX(-100px);
+}
+.letter_content .logo {
+    position: absolute;
+    width: 35px;
+    right: 0;
+    bottom: 5px;
+}
+.dialog {
+    position: absolute;
+    background-color: white;
+    width: 60%;
+    border-radius: 5px;
+    padding: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 3;
+}
+.dialog .input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+.dialog .button_container {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+.dialog .button {
+    padding: 5px 10px 5px 10px;
+}
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.651);
+    display: none;
+    z-index: 2;
+}
+.error_msg {
+    color: red;
+}
+
+.balloon {
+    position: fixed;
+    bottom: -100px;
+    width: 50px;
+    animation: float 10s linear infinite;
+    z-index: 1;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0) translateX(0);
+    }
+    to {
+        transform: translateY(-100vh) translateX(20px);
+    }
+}
+
+@media (min-width: 800px) {
+    .dialog {
+        width: 400px;
+    }
+    .cake_container .cake_img {
+        width: 200px;
+    }
+    .letter {
+        position: absolute;
+        width: 150px;
+        top: 10%;
+        left: 45%;
+    }
+    .letter_content {
+        width: 400px;
+    }
+    .point-icon {
+        top: 33%;
+    }
+}
